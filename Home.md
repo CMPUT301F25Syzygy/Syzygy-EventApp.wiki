@@ -1,0 +1,25 @@
+Welcome to the Syzygy-EventApp wiki!
+
+[Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
+
+We want to design and implement an app where people can sign up for events at community centers that are popular and fill up fast. Everyone will have a fair chance at being selected to participate in the registered event(s) by a lottery system, which will randomly select entrants and let them accept/decline an invitation until the desired number of entrants have accepted.
+
+## Members
+
+| Github User  | CCID     |
+| ------------ | -------- |
+| `maheen-001` | `maabbas1` |
+| `Sar-uni` | `stmoham1` |
+| `aliha66` | `aliha` |
+| `averagestardust` | `wdurbano` |
+| `travisborn` | `tborn` |
+| `alex-kumpula` | `ajkumpul` |
+
+## Project Milestones
+
+- Part 1:
+-- [team.txt](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/blob/main/doc/team.txt)
+- Part 2:
+-- [Product Backlog](https://github.com/orgs/CMPUT301F25Syzygy/projects/1)
+-- [Storyboards](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/tree/main/doc/ui-mockups/storyboards)
+-- [CRC Cards](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/tree/main/doc/CRC)
