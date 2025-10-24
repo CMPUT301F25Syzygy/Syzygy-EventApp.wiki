@@ -22,5 +22,5 @@ We want to design and implement an app where people can sign up for events at co
 - Part 2:
     - [Product Backlog](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/wiki/Part-2:-Product-Backlog#product-backlog)
     - [UI Mockups](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/wiki/Part-2:-UI-Mockups)
-    - [Storyboards](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/tree/main/doc/ui-mockups/storyboards)
+    - [Storyboards](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/wiki/Part-2:-Storyboards)
     - [CRC Cards](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/tree/main/doc/CRC)
