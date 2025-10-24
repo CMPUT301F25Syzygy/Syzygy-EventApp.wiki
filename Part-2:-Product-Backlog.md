@@ -2,7 +2,7 @@
 
 This page contains all the user stories we need to implement in the app. We label each story with a risk level, story points, and release checkpoint in the [product backlog](https://github.com/orgs/CMPUT301F25Syzygy/projects/1/views/1), and also give each story acceptance criteria.
 
-### User:
+### User
 
 |User Story Code| User Story Description|
 |---|---|
@@ -26,7 +26,7 @@ This page contains all the user stories we need to implement in the app. We labe
 | US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details. |
 | US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password. |
 
-### Organizer:
+### Organizer
 
 |User Story Code| User Story Description|
 |---|---|
@@ -50,7 +50,7 @@ This page contains all the user stories we need to implement in the app. We labe
 |US 02.07.02| As an organizer I want to send notifications to all selected entrants
 |US 02.07.03| As an organizer I want to send a notification to all cancelled entrants
 
-### Admin:
+### Admin
 
 |User Story Code| User Story Description|
 |---|---|
