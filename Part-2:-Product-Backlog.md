@@ -1,6 +1,6 @@
 ## Product Backlog
 
-This page contains all the user stories we need to implement in the app. We label each story with a risk level, story points, and release checkpoint in the [product backlog](https://github.com/orgs/CMPUT301F25Syzygy/projects/1/views/1)
+This page contains all the user stories we need to implement in the app. We label each story with a risk level, story points, and release checkpoint in the [product backlog](https://github.com/orgs/CMPUT301F25Syzygy/projects/1/views/1), and also give each story acceptance criteria.
 
 ### User:
 
