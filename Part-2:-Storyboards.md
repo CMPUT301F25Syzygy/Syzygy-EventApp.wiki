@@ -15,7 +15,7 @@
 <img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/8e16beb5-e930-4ee8-a5b1-a0bb38a682e6" />
 
 ## Leave an Event
-<img width="100%" height="100%" alt="Leave Events" src="https://github.com/user-attachments/assets/ceafa886-605f-4681-b6c4-54b2cfcc7c9e" />
+<img width="100%" height="100%" alt="Storyboard_ Leave Events" src="https://github.com/user-attachments/assets/cd219d2c-ca58-487e-9642-741c107dea44" />
 
 ## Event Invitation
 
