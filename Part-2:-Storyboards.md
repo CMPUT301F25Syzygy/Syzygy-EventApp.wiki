@@ -12,8 +12,6 @@
 
 ## Join an Event
 
-<img width="100%" height="100%" alt="Join Event" src="https://github.com/user-attachments/assets/fc8079ae-dc2b-4ba7-8004-9801068d63ff" />
-
 <img width="100%" height="100%" alt="Join Event" src="https://github.com/user-attachments/assets/05407d49-8ec4-4ba2-89b3-e03db16f97d6" />
 
 ## Leave an Event
@@ -21,7 +19,7 @@
 
 ## Event Invitation
 
-<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/d22cc56f-cde2-41e1-a7cc-ae3685cde351" />
+<img width="100%" height="100%" alt="Event Invite" src="https://github.com/user-attachments/assets/4cf2139e-41dc-4768-b092-bf3155e551b5" />
 
 ## Edit Event
 
