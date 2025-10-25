@@ -12,7 +12,7 @@
 
 ## Join an Event
 
-<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/8e16beb5-e930-4ee8-a5b1-a0bb38a682e6" />
+<img width="100%" height="100%" alt="Join Event" src="https://github.com/user-attachments/assets/fc8079ae-dc2b-4ba7-8004-9801068d63ff" />
 
 ## Leave an Event
 <img width="100%" height="100%" alt="Storyboard_ Leave Events" src="https://github.com/user-attachments/assets/cd219d2c-ca58-487e-9642-741c107dea44" />
