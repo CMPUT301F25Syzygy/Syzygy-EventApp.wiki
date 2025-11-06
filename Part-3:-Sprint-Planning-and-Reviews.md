@@ -1,0 +1,64 @@
+# Sprint 1: October 7 - 14
+
+## Planning Meeting
+### CRC Cards: Wren, Alex, and Travis
+- Brainstorm a list of classes that we need for the project
+- Assign responsibilities to each class
+- List collaborators, if applicable, to each class
+- Estimated Time: 5 hours as a team
+### Product Backlog: Maheen, Aliha, and Sarah
+- Assign labels to each user story:
+    - Story Points (1-7): indicate how much time, effort, and resources the story needs
+    - Risk Level (Low, Medium, High): indicates how important each story is to the overall function of the app
+    - Release Checkpoint (Halfway or Final): determine which user story should be release at each respective checkpoint
+- Maheen will handle the 01.xx stories, Sarah will do the 02.xx stories, and Aliha will complete the 03.xx ones.
+- Estimated Time: 1-2 hours per person
+
+## Sprint Retrospective
+### What went well:
+- Everyone finished their assigned tasks, and we now have a good idea of how we will move forward in the project and actually begin implementing it in Android Studio. 
+- We also have a clear idea of what functionality we'd like to have in the app by the halfway release (project part 3).
+### What could be improved:
+- Our program has a lot of classes outlined in the CRC (low cohesion), so we might need to go and review those
+
+## Sprint Review
+### Work Completed:
+- The CRC Cards were created and filled in
+- All important labels were assigned to each user story in the product backlog
+### Work Not Completed:
+- N/A
+
+# Sprint 2: October 14 - 21
+
+## Planning Meeting
+### UI Mockups (with estimated time):
+- Each member will be responsible for certain fragments:
+    - Alex: Invite, Profile (1-2 hours)
+    - Sarah: Find Events (1-2 hours)
+    - Wren: Joined Events, Administrator, Organize Events, Send Notification (2-3 hours)
+    - Maheen: Event Details (1-2 hours)
+    - Travis: QR Scanner, Organizer Event Details (2-3 hours)
+    - Aliha: Organizer Event Edit Details, QR Generator (1-2 hours)
+
+### Storyboards (with estimated time):
+- Each team member will work on certain storyboards:
+    - Maheen: Bottom App Bar Navigation, Join Events, Leave Events (3-4 hours)
+    - Wren: 
+    - Aliha:
+    - Sarah:
+    - Travis:
+    - Alex: Profile (1-2 hours)
+
+## Sprint Retrospective
+### What went well:
+- Once again, everyone completed all their assigned tasks, and we designed very detailed and robust UI Mockups and Storyboards to give us a clear vision of how our app will look like, and how user interactions will work.
+### What could be improved:
+- Our team and the TA actually missed the portion about the acceptance criteria in the product backlog, so we will have to return to that and implement is
+- We need to create a GitHub wiki for our project where all of our deliverables for each project part are clearly organized.
+
+## Sprint Review
+### Work Completed:
+- UI Mockups for every fragment
+- Storyboards for core user interactions, such as using the bottom app navigation bar and creating/editing events
+
+# Sprint 3: October 21 - 28
