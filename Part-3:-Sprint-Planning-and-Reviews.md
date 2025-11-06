@@ -43,11 +43,9 @@
 ### Storyboards (with estimated time):
 - Each team member will work on certain storyboards:
     - Maheen: Bottom App Bar Navigation, Join Events, Leave Events (3-4 hours)
-    - Wren: 
-    - Aliha:
-    - Sarah:
-    - Travis:
-    - Alex: Profile (1-2 hours)
+    - Wren: Create Events and Edit Events (2-3 hours)
+    - Travis: View Organizer's Event Details (1-2 hours)
+    - Alex: Profile and Event Invitation (2-3 hours)
 
 ## Sprint Retrospective
 ### What went well:
@@ -68,15 +66,17 @@
 ## Planning Meeting
 ### Add Acceptance Criteria to Product Backlog (Maheen, Sarah, Aliha):
 - Like before, Maheen will handle the 01.xx stories, Sarah will do the 02.xx stories, and Aliha will do the 03.xx stories.
+- Estimated Time: 1-2 hours per member
 
 ### Create a GitHub Wiki:
 - Maheen and Sarah will create the Wiki, including a home page, and separate pages for the different deliverables of each part so far.
+- Estimated Time: 1-2 hours
 
 ### Begin Coding:
-- Alex will create GitHub actions for testing, building, and javadoc deployment
-- Alex will also integrate Firebase into the app
-- Wren will create the bottom navigation bar
-- Travis will create the Role Enum class, along with a CRC card for it since it's a new addition
+- Alex will create GitHub actions for testing, building, and javadoc deployment (1-2 hours)
+- Alex will also integrate Firebase into the app (1-2 hours)
+- Wren will create the bottom navigation bar and implement empty placeholder classes for core functions (2-3 hours)
+- Travis will create the Role Enum class, along with a CRC card for it since it's a new addition (1-2 hours)
 
 ## Sprint Retrospective
 ### What went well:
@@ -84,3 +84,22 @@
 - We also have roles created, and Firebase ready to use
 ### What could be improved:
 - This week was a bit slower due to team members having several midterms
+
+## Sprint Review
+### Work Completed:
+- 
+
+# Sprint 4: October 28 - November 4
+
+## Planning Meeting
+
+### Backend Classes:
+- Maheen: Organizer, ~~Organizer Controller~~ (deprecated), and relevant tests (2-3 hours)
+- Travis: Invitation, InvitationController, User, UserController, and relevant tests (3-4 hours)
+- Wren: User, UserController, and a Development environment (seperate firebase) (3-4 hours)
+- Aliha: Event, EventController, and relevant tests (2-3 hours)
+- Alex: Device-based id generation (1-2 hours)
+
+### Frontend Classes:
+- Sarah: xml files for find events and join events (1-2 hours)
+- Alex: xml and java files for profile fragment (1-2 hours)
