@@ -51,7 +51,7 @@
 
 ## Sprint Retrospective
 ### What went well:
-- Once again, everyone completed all their assigned tasks, and we designed very detailed and robust UI Mockups and Storyboards to give us a clear vision of how our app will look like, and how user interactions will work.
+- Once again, everyone completed all their assigned tasks, and we designed very detailed and robust UI Mockups & Storyboards that give us a clear vision of how our app will look like, and how user interactions will work.
 ### What could be improved:
 - Our team and the TA actually missed the portion about the acceptance criteria in the product backlog, so we will have to return to that and implement is
 - We need to create a GitHub wiki for our project where all of our deliverables for each project part are clearly organized.
@@ -60,5 +60,27 @@
 ### Work Completed:
 - UI Mockups for every fragment
 - Storyboards for core user interactions, such as using the bottom app navigation bar and creating/editing events
+### Work not completed:
+- As mentioned above, the acceptance criteria for the stories in the product backlog still needs to be completed.
 
 # Sprint 3: October 21 - 28
+
+## Planning Meeting
+### Add Acceptance Criteria to Product Backlog (Maheen, Sarah, Aliha):
+- Like before, Maheen will handle the 01.xx stories, Sarah will do the 02.xx stories, and Aliha will do the 03.xx stories.
+
+### Create a GitHub Wiki:
+- Maheen and Sarah will create the Wiki, including a home page, and separate pages for the different deliverables of each part so far.
+
+### Begin Coding:
+- Alex will create GitHub actions for testing, building, and javadoc deployment
+- Alex will also integrate Firebase into the app
+- Wren will create the bottom navigation bar
+- Travis will create the Role Enum class, along with a CRC card for it since it's a new addition
+
+## Sprint Retrospective
+### What went well:
+- Everyone finished their assigned tasks, and we now have a consistent navBar and stack that handles our various screens
+- We also have roles created, and Firebase ready to use
+### What could be improved:
+- This week was a bit slower due to team members having several midterms
