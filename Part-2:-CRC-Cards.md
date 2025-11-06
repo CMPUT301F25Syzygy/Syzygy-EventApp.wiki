@@ -1,3 +1,477 @@
-## CRC Cards
+# CRC Cards
 
-All [CRC Cards](https://docs.google.com/document/d/1WhFR0cpOFgx4VZ1zTP81YjXwTTMOEul7uS_WsjCoNGw/edit?tab=t.0) were made using google docs.
+# Administrator (inherits User) (model)
+## responsibility
+- Stands as a place holder if we find responsibilities
+## collaborators
+
+
+# AdministratorFragment
+## responsibility
+- Display a list of all events
+- Display a list of all users
+- Dispaly a list of organizer notifications
+## collaborators
+- EventSummaryListView
+- UserListView
+- NotificationListView
+- MainActivity
+
+
+# csvGenerator
+## responsibility
+- Generate csv data from a set of columns (list of lists)
+## collaborators
+
+
+# Event (model)
+## responsibility
+- Store name/description
+- Store waiting list entrants
+- Store invitations
+- Store location
+- Store an event poster
+- Store max number of entrants
+## collaborators
+- Entrant
+- Invitation
+
+
+# EventController
+## responsibility
+- Get event name/description from the database
+- Get event poster/image
+- Get how many entrants are on the waiting list
+- Get the event location from the database
+- Create a new event and add it to an organizer’s owned events
+- Update and event information
+- Validate event information when created or updated
+- Update event information in database
+## collaborator
+- Event
+- EventSummaryView
+- EventOrganizerSummaryView
+- EventDetailsView
+- EventOrganizerDetailsView
+- EventOrganizerEditDetailsView
+
+
+# EventDetailsFragment
+## responsibility
+- Display button to join/leave the waitlist
+- Display button to open the `QRGenerateView`
+- Display `Event` title
+- Display `Event` location
+- Display `Event` lottery time
+- Display `Event` start time
+- Display `Event` end time
+- Display `Event` poster
+- Display `Event` discription
+- Display `Oraganizer`'s name
+- Display `Oraganizer`'s contact info (if enabled by them)
+- Open location in map software (google maps or whatever is the OS default is)
+- Display Disable Poster button (if on an admin's device)
+- Display Remove button (if on an admin's device)
+## collaborators
+- Event
+- Organizer
+- EventOrganizerController
+- QRGenerateView
+
+
+# EventSummaryListView
+## responsibility
+- Display the title of the list
+- Display the number of events in the list
+- Display a list of `EventSummaryView`s for each event
+## collaborators
+- Event
+- EventSummaryView
+
+
+# EventSummaryView
+## responsibility
+- Display the name of an `Event`
+- Display the status of an `Event` (Open/Lottery Done/Finshed/Waitlist/Not Selected/Pending/Accepted/Rejected)
+- Display the start date and time of an `Event`
+- Display the location of an `Event`
+- Display a "Disable Banner" button if on an admin's device
+- Display a "Remove" button if on an admin's device
+## collaborators
+- Event
+- EventSummaryListView
+
+
+# FindEventsFragment
+## responsibility
+- Date selector to filter events by a date range
+- Range selector to filter events by distance
+- Search bar to search for events by name/description
+- Display a list of events
+- Give button to open QRScanFragment
+## collaborators
+- Event
+- EventSummaryListView
+- QRScanFragment
+- MainActivity
+
+
+# ImageListController
+## responsibility
+- Retrieve all images from the database
+- Delete an image from the database
+## collaborators
+- ImageListView
+
+
+# ImageListView
+## responsibility
+- Display a list of all images in the database
+- Allow administrators to browse and delete images from the database
+## collaborators
+- ImageListController
+
+
+# Invitation (model)
+## responsibility
+- Store an event the invitation is for
+- Store the organizer it was sent by
+- Store the user who is the recipient
+- Store whether the invitation has been accepted or not
+- Store the timestamp of when the invitation was sent
+- Store the timestamp of when the invitation was accepted or rejected
+## collaborators
+- Event
+- User
+- Organizer
+
+
+# InvitationController
+## responsibility
+- Gets the invitation info from the database
+- Set the invitation accepted/rejected status in the database
+## collaborators
+- User
+- Invitation
+- InvitationView
+
+
+# InviteFragment
+## responsibility
+- Display the event title you were invited to
+- Display the location
+- Display the start time/date
+- Display a more details button
+- Display an accept and reject button
+## collaborators
+- InvitationController
+- Invitation
+- User
+- Event
+- MainActivity
+
+
+# JoinedEventsFragment
+## responsibility
+- Display a list of upcoming events the user has joined
+- Display a list of past events the user joined
+## collaborators
+- EventController
+- EventSummaryListView
+- MainActivity
+
+
+# LotteryManager (server-side)
+## responsibility
+- Tracks the time until an event’s signup period is over
+- Randomly selects entrants when a signup period ends
+- Generate notifications with the `NotificationManager` entrants are invited/rejected
+## collaborators
+- NotificationManager
+- Notification
+
+
+# MainActivity
+## responsibility
+- Display a `NavigationStackFragment` with the many 3/4/5 menus depending on user role
+- Allow switching between different fragments
+- Interrupt current fragment with an `InviteFragment` when an invite comes from the server, or when the app is opened to a pending invite
+## collaborators
+- NavigationStackFragment
+- InviteFragment
+
+
+# NavigationStackFragment
+## responsibilities
+- Allow switching between different fragments
+- Provide a navbar to choose fragments
+- By default show a navbar button to open `ProfileFragment`
+- By default show a navbar button to open `FindEventsFragment`
+- By default show a navbar button to open `JoinedEventsFragment`
+- By default show a navbar button to open `OrganizerFragment`
+- By default show a navbar button to open `AdministatorFragment`
+- Allow fragments to open subfragments
+- Allow subfragments to exit to their parent fragment
+- Allow fragments to customize the navbar with different items suited to their
+  needs
+## collaborators
+- ProfileFragment
+- FindEventsFragment
+- JoinedEventsFragment
+- OrganizerFragment
+- AdministatorFragment
+
+
+# Notification (model)
+## responsibility
+- Store title and description
+- Store which event it is related to
+- Store which organizer sent it (if any)
+- Store which users it was sent to
+## collaborators
+- NotificationController
+- Event
+- Organizer
+- EntrantController
+
+
+# NotificationController
+## responsibility
+- Retrieve notifications from the database
+- Delete a notification from the database, and cancel it for users
+- Post organizer notifications to the server and add it to the database
+## collaborators
+- Notification
+- NotificationListView
+
+
+# NotificationListView
+## responsibility
+- Display the title of the list
+- Display a count of how many notifications
+- Allow user to minimize list (like an accordion menu)
+- Display a list of `NotificationView`s for each notification
+## collaborators
+- Notification
+- NotificationView
+- NotificationController
+
+
+# NotificationManager (server-side)
+## responsibility
+- Dispatch notifications to users from the server
+- Allow notifications to be canceled if removed by admins
+## collaborators
+- Notification
+- LotteryManager
+
+
+# NotificationView
+## responsibility
+- Display the date/time of an organizer notification
+- Display the body of an organizer notification
+- Display the organizer as a `UserView`
+- Display a button to delete the notification (for admins)
+## collaborators
+- Notification
+- UserView
+- NotificationController
+
+
+# Organizer (inherits User) (model)
+## responsibility
+- Aggregate owned events
+## collaborators
+- Event
+
+
+# OrganizerEventDetailsFragment
+## responsibility
+- Display `Event` title
+- Display `Event` location
+- Display `Event` lottery time
+- Display `Event` start time
+- Display `Event` end time
+- Display `Event` poster
+- Display `Event` discription
+- Display button to send invites early or again
+- Display button to cancel pending invites
+- Display button to send notifications to users (in a pop-up)
+- Display button to open the `QRGenerateView`
+- Display button to export users with accepted invites to CSV
+- Display 'UserListView' of users on the waitlist
+- Display 'UserListView' of users with pending invites
+- Display 'UserListView' of users with accepted invites
+## collaborators
+- Event
+- Organizer
+- EventController
+- QRGenerateView
+- CSVGenerator
+- SendNotificationsView
+
+
+# OrganizerEventEditDetailsFragment
+## responsibility
+- Display Cancel and Create buttons when making a new event
+- Display Delete, Update, and Revert buttons when editing existing event
+- Display input to set `Event` title
+- Display input to select `Event` location
+- Display input to select `Event` lottery time
+- Display input to select `Event` start time
+- Display input to select `Event` end time
+- Display input to set `Event` entrant limit
+- Display input to import `Event` poster
+- Display input to set `Event` discription
+- Display toggle to show/hide contact info to entrants
+## collaborators
+- Event
+- EventController
+- Organizer
+
+
+# OrganizerEventSummaryListView
+## responsibility
+- Display the title of the list
+- Display the number of events in the list
+- Display a list of `OrganizerEventSummaryView`s for each event
+## collaborators
+- Event
+- OrganizerEventSummaryView
+
+
+# OrganizerEventSummaryView
+## responsibility
+- Display the name of an `Event`
+- Display the status of an `Event` (Full/Invites Sent/Waitlist Open/Finished)
+- Display how many people have accepted invites 
+- Display max number of attendents
+- Display how many are intrested (waitlisted or pending invite)
+- Display the start date and time of an `Event`
+- Display the location of an `Event`
+## collaborators
+- Event
+- EventController
+- EventSummaryListView
+
+
+# OrganizeFragment
+## responsibility
+- Display a button to create a new event
+- Display a list of owned events
+- Tap an event to open its EventOrganizerView
+## collaborators
+- Organizer
+- OrganizerController
+- OrganizerEventSummaryListView
+- MainActivity
+
+
+# ProfileFragment
+## responsibility
+- Display role Entrant/Organizer/Admin
+- Display editable name
+- Display editable email/phone number
+- Display toggle to opt out of organizer notifications
+- Display toggle to opt out of lottery notifications
+- Display button to start organizing (of if never demoted)
+## collaborators
+- User
+- UserController
+- MainActivity
+
+
+#QRGenerateView
+## responsibility
+- Generate QR codes
+- Display a view of the QR code
+- Export button
+## collaborators
+- EventDetailsView
+- EventOrganizerDetailsView
+
+
+# QRScanFragment
+## responsibility
+- Get permission to use the camera
+- Scan for QR codes
+- Open an EventView for any valid QR codes scanned
+## collaborators
+- EventView
+
+
+# Role
+## responsibility
+- Represents the type of authorization a user has
+## collaborators
+- User
+- UserController
+- NavigationStackFragment
+
+
+# SendNotificationView
+## responsibility
+- Input for a notification title
+- Input for a notification description
+- Check box to send to waitlist entrants
+- Check box to send to entrants with pending invites
+- Check box to send to entrants with accepted invites
+- A send button
+- A cancel button
+## collaborators
+- Notification
+- OrganizerEventDetailsFragment
+- NotificationController
+
+
+# User (model)
+## responsibility
+- Store name, email and contact info
+- Store random user ID
+- Store the user's profile picture
+- Store if the user's profile picture has been disable/hidden
+- Store if the user has ever been demoted (and thus can't make themself an organizer again)
+## collaborators
+- Events (must be navigable both ways)
+
+
+# UserController
+## responsibility
+- Create/update profile
+- Delete profile
+- Receive/opt out of notifications
+- Accept/decline invitations
+- Transform users into different types (Entrant/Organizer/Administrator)
+- Retrieve all users from the database
+## collaborators
+- User
+- UserView
+- EventView
+- EventListView
+- Notification
+- EventOrganizerView
+
+
+# UserListView
+## responsibility
+- Display a list title
+- Display the number of `User`s are in the list
+- Allow user to minimize list (like an accordion menu)
+- Display a list of `UserView`s for each `User` in the list
+## collaborators
+- User
+- UserView
+
+
+# UserView
+## responsibility
+- Display role Entrant/Organizer/Admin
+- Display name
+- Display email/phone number
+- Display promote button (if on a admin device demoted)
+- Display demote button (if on a admin device demoted)
+- Display disable banner button (if on a admin device demoted)
+- Display ban button (if on a admin device demoted)
+## collaborators
+- User
+- UserController
