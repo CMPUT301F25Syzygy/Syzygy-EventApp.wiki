@@ -51,7 +51,7 @@
 ### What went well:
 - Once again, everyone completed all their assigned tasks, and we designed very detailed and robust UI Mockups & Storyboards that give us a clear vision of how our app will look like, and how user interactions will work.
 ### What could be improved:
-- Our team and the TA actually missed the portion about the acceptance criteria in the product backlog, so we will have to return to that and implement is
+- Our team and the TA actually missed the portion about the acceptance criteria in the product backlog, so we will have to return to that and implement it
 - We need to create a GitHub wiki for our project where all of our deliverables for each project part are clearly organized.
 
 ## Sprint Review
@@ -87,7 +87,12 @@
 
 ## Sprint Review
 ### Work Completed:
-- 
+- Product Backlog is complete
+- GitHub Wiki was created and is up to date
+- GitHub actions / CI development
+- NavBar (basic implementation for entrants), Roles, and Firebase
+### Work Not Completed:
+- N/A
 
 # Sprint 4: October 28 - November 4
 
@@ -103,3 +108,14 @@
 ### Frontend Classes:
 - Sarah: xml files for find events and join events (1-2 hours)
 - Alex: xml and java files for profile fragment (1-2 hours)
+
+## Sprint Retrospective
+### What went well:
+- We were able to complete a lot of the backend models and controllers, allowing us to move on to the next step (making layouts and functionality)
+### What could be improved:
+- We had some issues with the Controllers lacking encapsulation, which Wren was able to work on and resolve. Moving forward, we will all try to follow better programming practices, especially encapsulation, so this doesn't happen again.
+
+## Sprint Review
+### Work Completed:
+- User, Invitation, Event, and Organizer models, controllers, and tests
+- 
