@@ -136,7 +136,7 @@
 - Implement Find Events and Event Details to enable sign up:
     - Handles: [US 01.01.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/2), [US 01.01.03](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/4), [US 01.06.02](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/19)
     - Estimated Time: 10 hours
-    - Assignees: Aliha, Travis, Sarah
+    - Assignees: Maheen, Travis, Sarah
 - Implement User Event Summary to allow the user to see the events they've signed up for, and let them choose to leave the waiting list:
     - Handles: [US 01.01.02](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/3)
     - Estimated Time: 10 hours
@@ -151,8 +151,8 @@
     - Estimated Time: 6 hours
     - Assignees: Wren
 - Create the UML Diagram for our current project
-    - Estimated Time: 5 hours
-    - Assignees: Aliha
+    - Estimated Time: 7 hours
+    - Assignees: Aliha, Alex
 - Update the Wiki with each week's Scrum Sprint Meeting
     - Estimated Time: 3 hours
     - Assignees: Maheen
