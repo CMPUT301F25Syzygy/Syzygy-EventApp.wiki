@@ -147,6 +147,7 @@
     - Assignees: Maheen
 - Implement the fragment to let Organizers create/edit events and view the event's details:
     - Handles: [US 02.01.04](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/22), [US 02.02.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/23), [US 02.03.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/26), [US 02.06.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/32), [US 02.06.02](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/33), [US 02.06.03](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/34)
+     - Assignees: Sarah
 - Update NavBar to allow different functionality and access to fragments based on role, and update app UI:
     - Estimated Time: 6 hours
     - Assignees: Wren
