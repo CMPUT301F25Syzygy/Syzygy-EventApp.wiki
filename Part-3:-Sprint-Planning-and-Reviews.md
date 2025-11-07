@@ -134,19 +134,19 @@
 
 ### Complete User Stories Marked for the Halfway Checkpoint Release:
 - Implement Find Events and Event Details to enable sign up:
-    - Handles: US 01.01.01, US 01.01.03, US 01.06.02
+    - Handles: [US 01.01.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/2), [US 01.01.03](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/4), [US 01.06.02](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/19)
     - Estimated Time: 10 hours
     - Assignees: Aliha, Travis, Sarah
 - Implement User Event Summary to allow the user to see the events they've signed up for, and let them choose to leave the waiting list:
-    - Handles: US 01.01.02
+    - Handles: [US 01.01.02](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/3)
     - Estimated Time: 10 hours
     - Assignees: Sarah, Travis, Alex
 - Implement QRScanner Fragment to allow the user to scan QR Codes and view event details from there:
-    - Handles: US 01.06.01
+    - Handles: [US 01.06.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/18)
     - Estimated Time: 6 hours
     - Assignees: Maheen
 - Implement the fragment to let Organizers create/edit events and view the event's details:
-    - Handles: US 02.01.04, US 02.02.01, US 02.03.01, US 02.06.01, US 02.06.02, US 02.06.03
+    - Handles: [US 02.01.04](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/22), [US 02.02.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/23), [US 02.03.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/26), [US 02.06.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/32), [US 02.06.02](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/33), [US 02.06.03](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/34)
 - Update NavBar to allow different functionality and access to fragments based on role:
     - Estimated Time: 6 hours
     - Assignees: Wren
