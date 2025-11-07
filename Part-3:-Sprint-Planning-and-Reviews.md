@@ -135,9 +135,21 @@
 ### Complete User Stories Marked for the Halfway Checkpoint Release:
 - Implement Find Events and Event Details to enable sign up:
     - Handles: US 01.01.01, US 01.01.03, US 01.06.02
+    - Estimated Time: 10 hours
+    - Assignees: Aliha, Travis, Sarah
 - Implement User Event Summary to allow the user to see the events they've signed up for, and let them choose to leave the waiting list:
     - Handles: US 01.01.02
+    - Estimated Time: 10 hours
+    - Assignees: Sarah, Travis, Alex
 - Implement QRScanner Fragment to allow the user to scan QR Codes and view event details from there:
     - Handles: US 01.06.01
+    - Estimated Time: 6 hours
+    - Assignees: Maheen
 - Implement the fragment to let Organizers create/edit events and view the event's details:
     - Handles: US 02.01.04, US 02.02.01, US 02.03.01, US 02.06.01, US 02.06.02, US 02.06.03
+- Update NavBar to allow different functionality and access to fragments based on role:
+    - Estimated Time: 6 hours
+    - Assignees: Wren
+- Create the UML Diagram for our current project
+    - Estimated Time: 5 hours
+    - Assignees: Aliha
