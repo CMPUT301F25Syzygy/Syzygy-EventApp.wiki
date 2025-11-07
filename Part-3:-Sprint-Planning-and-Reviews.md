@@ -101,17 +101,19 @@
 ### Backend Classes:
 - Maheen: Organizer, ~~Organizer Controller~~ (deprecated), and relevant tests (2-3 hours)
 - Travis: Invitation, InvitationController, User, UserController, and relevant tests (3-4 hours)
-- Wren: User, UserController, and a Development environment (seperate firebase) (3-4 hours)
+- Wren: User, UserController, and a Development environment (separate firebase) (3-4 hours)
 - Aliha: Event, EventController, and relevant tests (2-3 hours)
 - Alex: Device-based id generation (1-2 hours)
+    - Closes [US 01.07.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/20)
 
 ### Frontend Classes:
 - Sarah: xml files for find events and join events (1-2 hours)
 - Alex: xml and java files for profile fragment (1-2 hours)
+    - Closes [US 01.02.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/6), [US 01.02.02](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/7)
 
 ## Sprint Retrospective
 ### What went well:
-- We were able to complete a lot of the backend models and controllers, allowing us to move on to the next step (making layouts and functionality)
+- We were able to complete a lot of the backend models and controllers, allowing us to move on to the next step (making layouts and adding functionality)
 ### What could be improved:
 - We had some issues with the Controllers lacking encapsulation, which Wren was able to work on and resolve. Moving forward, we will all try to follow better programming practices, especially encapsulation, so this doesn't happen again.
 
@@ -125,3 +127,17 @@
 - N/A
 ### Current system state:
 - We currently have basic navigation from fragment-to-fragment using the NavStack on the user (entrant) side. Some fragments, such as the QR Scanner, as blank with placeholder text since their xml isn't implemented yet, but joinEvents, eventHistory, and profile fragments all have layouts, with the last one having functionality as well.
+
+# Sprint 5: November 4 - 18
+
+## Planning Meeting:
+
+### Complete User Stories Marked for the Halfway Checkpoint Release:
+- Implement Find Events and Event Details to enable sign up:
+    - Handles: US 01.01.01, US 01.01.03, US 01.06.02
+- Implement User Event Summary to allow the user to see the events they've signed up for, and let them choose to leave the waiting list:
+    - Handles: US 01.01.02
+- Implement QRScanner Fragment to allow the user to scan QR Codes and view event details from there:
+    - Handles: US 01.06.01
+- Implement the fragment to let Organizers create/edit events and view the event's details:
+    - Handles: US 02.01.04, US 02.02.01, US 02.03.01, US 02.06.01, US 02.06.02, US 02.06.03
