@@ -115,6 +115,18 @@
 - QRScanFragment
 - MainActivity
 
+# EventListView
+## Responsibility
+- Displays a list of EventViewHolders to show information about Events
+## Collaborators
+- Event
+- EventViewHolder
+
+# EventViewHolder
+## Responsibility
+- Displays information about an event (time, location, etc., see Event)
+## Collaborators
+- Event
 
 # ImageListController
 ## responsibility
