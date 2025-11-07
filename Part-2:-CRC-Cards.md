@@ -463,7 +463,7 @@
 - UserView
 
 
-# UserView
+# UserViewHolder
 ## responsibility
 - Display role Entrant/Organizer/Admin
 - Display name
