@@ -153,3 +153,6 @@
 - Create the UML Diagram for our current project
     - Estimated Time: 5 hours
     - Assignees: Aliha
+- Update the Wiki with each week's Scrum Sprint Meeting
+    - Estimated Time: 3 hours
+    - Assignees: Maheen
