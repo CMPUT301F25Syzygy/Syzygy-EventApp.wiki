@@ -116,6 +116,12 @@
 - We had some issues with the Controllers lacking encapsulation, which Wren was able to work on and resolve. Moving forward, we will all try to follow better programming practices, especially encapsulation, so this doesn't happen again.
 
 ## Sprint Review
-### Work Completed:
+### Work completed:
 - User, Invitation, Event, and Organizer models, controllers, and tests
-- 
+- Basic Profile implementation (can edit fields).
+- xml for finding events
+- xml for the user's joined events
+### Work not completed:
+- N/A
+### Current system state:
+- We currently have basic navigation from fragment-to-fragment using the NavStack on the user (entrant) side. Some fragments, such as the QR Scanner, as blank with placeholder text since their xml isn't implemented yet, but joinEvents, eventHistory, and profile fragments all have layouts, with the last one having functionality as well.
