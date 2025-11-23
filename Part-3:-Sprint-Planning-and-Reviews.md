@@ -107,7 +107,7 @@
     - Closes [US 01.07.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/20)
 
 ### Frontend Classes:
-- Sarah: xml files for find events and join events (1-2 hours)
+- Sarah: xml files for find events, join events, invite events and event summary (2-3 hours)
 - Alex: xml and java files for profile fragment (1-2 hours)
     - Closes [US 01.02.01](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/6), [US 01.02.02](https://github.com/CMPUT301F25Syzygy/Syzygy-EventApp/issues/7)
 
