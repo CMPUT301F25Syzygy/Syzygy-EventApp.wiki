@@ -43,6 +43,12 @@
 - Profile Upload Ability
      - Estimated Time: 3 hours
      - Assignees: Alex
+- Notifications and Lottery:
+     - Estimated Time: 10 hours
+     - Assignees: Wren
+- Invitations:
+     - Estimated Time: 10 hours
+     - Assignees: Alex, Travis, Wren
 - Updated UML for part 4
      - Estimated Time: 5 hours
      - Assignees: Aliha, Sarah
