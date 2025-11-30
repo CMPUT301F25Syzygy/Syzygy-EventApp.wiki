@@ -160,6 +160,8 @@
 ## Sprint Retrospective
 ### What went well:
 - We were able to complete a lot of the user stories and bring the frontend and backend implementations together.
+### What could be improved:
+- We are still missing core lottery functionality, which the TA brought up as well.
 
 ## Sprint Review
 ### Work completed:
