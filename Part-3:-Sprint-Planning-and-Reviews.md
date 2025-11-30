@@ -157,3 +157,14 @@
 - Update the Wiki with each week's Scrum Sprint Meeting
     - Estimated Time: 3 hours
     - Assignees: Maheen
+## Sprint Retrospective
+### What went well:
+- We were able to complete a lot of the user stories and bring the frontend and backend implementations together.
+
+## Sprint Review
+### Work completed:
+- Full implementations for: find events; joined events; QR Scanner; NavBar
+### Work not completed:
+- N/A
+### Current system state:
+- We currently have basic entrant functionality. Users are able to join/leave events that are upcoming, and can also view their event histories.
