@@ -171,3 +171,4 @@
 - N/A
 ### Current system state:
 - We currently have basic entrant functionality. Users are able to join/leave events that are upcoming, and can also view their event histories.
+- Organizers also have basic functionality, and should be able to create/edit events (some features are missing, such as image upload and geolocation)
