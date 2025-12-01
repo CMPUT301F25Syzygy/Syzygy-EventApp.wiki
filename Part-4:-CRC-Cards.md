@@ -125,6 +125,7 @@
 - Organizer
 - EventOrganizerController
 - QRGenerateView
+- Maps
 
 # EventOrganizerDetailsView
 ## responsibility
@@ -139,6 +140,7 @@
 - UserController
 - NotificationController
 - UserListView
+- Maps
 
 # EventSummaryListView
 ## responsibility
@@ -148,7 +150,6 @@
 ## collaborators
 - Event
 - EventSummaryView
-
 
 # EventSummaryView
 ## responsibility
@@ -284,15 +285,16 @@
 
 # Maps
 ## responsibility
-- 
+- Opens a given location in an external Maps app
 ## collaborators
-- 
+- EventFragment
+- EventOrganizerDetailsView
 
 # MessagingService
 ## responsibility
-- 
+- Connects the Firebase messaging service to the app
 ## collaborators
-- 
+- NotificationManager
 
 # NavigationStackFragment
 ## responsibilities
@@ -346,14 +348,16 @@
 - Display a list of `NotificationView`s for each notification
 ## collaborators
 - Notification
-- NotificationView
-- NotificationController
+- NotificationListViewAdapter
 
 # NotificationListViewAdapter
 ## responsibility
-- 
+- Display the details of a notification as a list entry
+- Manage the list of notifications
+- Allow addition and deletion of notifications from the list
 ## collaborators
-- 
+- Notification
+- NotificationView
 
 # NotificationManager (server-side)
 ## responsibility
@@ -363,13 +367,11 @@
 - Notification
 - LotteryManager
 
-
 # Organizer (inherits User) (model)
 ## responsibility
 - Aggregate owned events
 ## collaborators
 - Event
-
 
 # OrganizerEventDetailsFragment
 ## responsibility
@@ -395,7 +397,6 @@
 - QRGenerateView
 - CSVGenerator
 - SendNotificationsView
-
 
 # OrganizerEventEditDetailsFragment
 ## responsibility
