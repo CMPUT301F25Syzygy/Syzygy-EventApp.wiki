@@ -22,6 +22,29 @@
 - AdminImageListFragment
 - AdminNotificationListFragment
 
+# AdminProfileListFragment
+## responsibility
+- 
+## collaborators
+- 
+
+# AdminEventListFragment
+## responsibility
+- 
+## collaborators
+- 
+
+# AdminImageListFragment
+## responsibility
+- 
+## collaborators
+- 
+
+# AdminNotificationListFragment
+## responsibility
+- 
+## collaborators
+- 
 
 # CsvGenerator
 ## responsibility
