@@ -543,16 +543,20 @@
 - Display a list title
 - Display the number of `User`s are in the list
 - Allow user to minimize list (like an accordion menu)
-- Display a list of `UserView`s for each `User` in the list
+- Display a list of users and their info for each `User` in the list
 ## collaborators
 - User
-- UserView
+- UserListViewAdapter
 
 # UserListViewAdapter
 ## responsibility
-- 
+- Take a list of users and display their information
+- Display user profile images
+- Display user names
+- Display user roles
 ## collaborators
-- 
+- User
+- UserListView
 
 # UserViewHolder
 ## responsibility
@@ -569,30 +573,36 @@
 
 # UserNotification
 ## responsibility
-- 
+- Maps a Notification to a User
+- Enables one Notification to be associated with many Users
 ## collaborators
-- 
+- User
+- Notification
 
 # WaitlistEntry
 ## responsibility
-- 
+- Represent an entry in a waitlist or event participant list
+- Contain user information along with the relevant timestamps
 ## collaborators
-- 
+- User
 
 # WaitlistEntryAdapter
 ## responsibility
-- 
+- Allows WaitlistEntry's to be displayed in a list
+- Populates WaitlistEntry details into a layout for rendering
 ## collaborators
-- 
+- WaitlistEntry
 
 # WaitlistMapFragment
 ## responsibility
-- 
+- Displays entrant locations for an event on an OSMdroid map
 ## collaborators
-- 
+- Event
+- EventController
 
 # WelcomeActivity
 ## responsibility
-- 
+- Displays a welcome screen when a User opens the App
+- Sends the user to MainActivity after they tap to continue
 ## collaborators
-- 
+- MainActivity
