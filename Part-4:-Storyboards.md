@@ -24,7 +24,5 @@
 
 ## Create Event
 
-<img width="100%" height="100%" alt="Create Event (1)" src="https://github.com/user-attachments/assets/32d47353-9a88-4866-8b9a-2cbeeaf3af7f" />
-
-
+<img width="100%" height="100%" alt="Create Event (1)" src="https://github.com/user-attachments/assets/0b48fcaf-763f-4a97-96e6-2d52a49a3767" />
 
