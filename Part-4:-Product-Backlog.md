@@ -4,7 +4,7 @@ This page contains all the user stories requested. We updated each story's risk 
 
 ### User
 
-|User Story Code| User Story Description|
+|User Story Code| User Story Description| Completed? |
 |---|---|---|
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | x |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. |
