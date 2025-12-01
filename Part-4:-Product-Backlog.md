@@ -1,6 +1,6 @@
 ## Product Backlog
 
-This page contains all the user stories requested. We updated each story's risk level, story points, acceptance criteria, and release checkpoint as needed in the [product backlog](https://github.com/orgs/CMPUT301F25Syzygy/projects/1/views/1). We also moved stories that have been completed accordingly.
+This page contains all the user stories requested. We updated each story's risk level, story points, acceptance criteria, and release checkpoint as needed in the [product backlog](https://github.com/orgs/CMPUT301F25Syzygy/projects/1/views/1). We also moved stories that have been completed accordingly in the product backlog, and marked them as completed here.
 
 ### User
 
