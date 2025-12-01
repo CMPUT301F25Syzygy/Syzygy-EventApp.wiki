@@ -155,21 +155,29 @@
 ## Collaborators
 - Event
 
-# ImageListController
+# ImageListAdapter
 ## responsibility
-- Retrieve all images from the database
-- Delete an image from the database
+- Display images and populate a view
+- Allow the deletion of images
 ## collaborators
 - ImageListView
-
 
 # ImageListView
 ## responsibility
 - Display a list of all images in the database
 - Allow administrators to browse and delete images from the database
 ## collaborators
-- ImageListController
+- ImageListAdapter
+- ImageWrapper
 
+# ImageWrapper
+## responsibility
+- Store a base64 encoded image
+- Provide metadata about the User or Event the image is associated with
+## collaborators
+- ImageListAdapter
+- User
+- Event
 
 # Invitation (model)
 ## responsibility
