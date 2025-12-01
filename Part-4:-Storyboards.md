@@ -16,7 +16,7 @@
 
 ## Event Invitation
 
-<img width="100%" height="100%" alt="Event Invite (1)" src="https://github.com/user-attachments/assets/d90824eb-c287-474a-a607-feb03de96a1c" />
+<img width="100%" height="100%" alt="Event Invite (2)" src="https://github.com/user-attachments/assets/f070e58b-9aea-48ac-9af2-c92776196fde" />
 
 ## Edit Event
 
