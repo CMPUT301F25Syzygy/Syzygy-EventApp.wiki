@@ -46,6 +46,12 @@
 ## collaborators
 - 
 
+# AppInstallationId
+## responsibility
+- 
+## collaborators
+- 
+
 # CsvGenerator
 ## responsibility
 - Generate csv data from a set of columns (list of lists)
@@ -84,7 +90,7 @@
 - EventOrganizerEditDetailsView
 
 
-# EventDetailsFragment
+# EventFragment
 ## responsibility
 - Display button to join/leave the waitlist
 - Display button to open the `QRGenerateView`
@@ -94,9 +100,9 @@
 - Display `Event` start time
 - Display `Event` end time
 - Display `Event` poster
-- Display `Event` discription
-- Display `Oraganizer`'s name
-- Display `Oraganizer`'s contact info (if enabled by them)
+- Display `Event` description
+- Display `Organizer`'s name
+- Display `Organizer`'s contact info (if enabled by them)
 - Open location in map software (google maps or whatever is the OS default is)
 - Display Disable Poster button (if on an admin's device)
 - Display Remove button (if on an admin's device)
@@ -105,6 +111,12 @@
 - Organizer
 - EventOrganizerController
 - QRGenerateView
+
+# EventOrganizerDetailsView
+## responsibility
+- 
+## collaborators
+- 
 
 
 # EventSummaryListView
@@ -155,13 +167,6 @@
 ## Collaborators
 - Event
 
-# ImageListAdapter
-## responsibility
-- Display images and populate a view
-- Allow the deletion of images
-## collaborators
-- ImageListView
-
 # ImageListView
 ## responsibility
 - Display a list of all images in the database
@@ -169,6 +174,13 @@
 ## collaborators
 - ImageListAdapter
 - ImageWrapper
+
+# ImageListViewAdapter
+## responsibility
+- Display images and populate a view
+- Allow the deletion of images
+## collaborators
+- ImageListView
 
 # ImageWrapper
 ## responsibility
@@ -249,6 +261,17 @@
 - InviteFragment
 - UserController
 
+# Maps
+## responsibility
+- 
+## collaborators
+- 
+
+# MessagingService
+## responsibility
+- 
+## collaborators
+- 
 
 # NavigationStackFragment
 ## responsibilities
@@ -305,6 +328,11 @@
 - NotificationView
 - NotificationController
 
+# NotificationListViewAdapter
+## responsibility
+- 
+## collaborators
+- 
 
 # NotificationManager (server-side)
 ## responsibility
@@ -313,18 +341,6 @@
 ## collaborators
 - Notification
 - LotteryManager
-
-
-# NotificationView
-## responsibility
-- Display the date/time of an organizer notification
-- Display the body of an organizer notification
-- Display the organizer as a `UserView`
-- Display a button to delete the notification (for admins)
-## collaborators
-- Notification
-- UserView
-- NotificationController
 
 
 # Organizer (inherits User) (model)
@@ -386,10 +402,10 @@
 - Display a list of `OrganizerEventSummaryView`s for each event
 ## collaborators
 - Event
-- OrganizerEventSummaryView
+- OrganizerEventSummaryFragment
 
 
-# OrganizerEventSummaryView
+# OrganizerEventSummaryFragment
 ## responsibility
 - Display the name of an `Event`
 - Display the status of an `Event` (Full/Invites Sent/Waitlist Open/Finished)
@@ -404,7 +420,7 @@
 - EventSummaryListView
 
 
-# OrganizeFragment
+# OrganizerFragment
 ## responsibility
 - Display a button to create a new event
 - Display a list of owned events
@@ -430,7 +446,7 @@
 - MainActivity
 
 
-#QRGenerateView
+# QRGenerateFragment
 ## responsibility
 - Generate QR codes
 - Display a view of the QR code
@@ -511,6 +527,11 @@
 - User
 - UserView
 
+# UserListViewAdapter
+## responsibility
+- 
+## collaborators
+- 
 
 # UserViewHolder
 ## responsibility
@@ -524,3 +545,33 @@
 ## collaborators
 - User
 - UserController
+
+# UserNotification
+## responsibility
+- 
+## collaborators
+- 
+
+# WaitlistEntry
+## responsibility
+- 
+## collaborators
+- 
+
+# WaitlistEntryAdapter
+## responsibility
+- 
+## collaborators
+- 
+
+# WaitlistMapFragment
+## responsibility
+- 
+## collaborators
+- 
+
+# WelcomeActivity
+## responsibility
+- 
+## collaborators
+- 
