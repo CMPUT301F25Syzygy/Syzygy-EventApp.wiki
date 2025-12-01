@@ -15,6 +15,7 @@
 - Navigate to AdminImageListFragment
 - Navigate to AdminNotificationListFragment
 ## collaborators
+- MainActivity
 - Administrator
 - AdminProfileListFragment
 - AdminEventListFragment
@@ -22,7 +23,7 @@
 - AdminNotificationListFragment
 
 
-# csvGenerator
+# CsvGenerator
 ## responsibility
 - Generate csv data from a set of columns (list of lists)
 ## collaborators
@@ -104,7 +105,6 @@
 ## collaborators
 - Event
 - EventSummaryListView
-
 
 # FindEventsFragment
 ## responsibility
