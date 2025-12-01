@@ -20,7 +20,7 @@
 
 ## Edit Event
 
-<img width="100%" height="100%" alt="Edit Event" src="https://github.com/user-attachments/assets/afb77b63-00da-435b-9b66-9b642196eaf8" />
+<img width="100%" height="100%" alt="Edit Event (3)" src="https://github.com/user-attachments/assets/310503c4-ff96-4910-abe3-8072a3ee54b5" />
 
 ## Create Event
 
