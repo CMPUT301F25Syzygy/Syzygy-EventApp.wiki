@@ -1,0 +1,30 @@
+## Bottom App Bar Navigation
+
+<img width="100%" height="100%" alt="Nav Bar" src="https://github.com/user-attachments/assets/309940b3-4abb-4499-807d-588d983d7597" />
+
+## Profile
+
+<img width="100%" height="100%" alt="Profile" src="https://github.com/user-attachments/assets/41ba4f65-e416-46fa-854e-95ea49a3311c" />
+
+## View Organizer's Event Details
+
+<img width="100%" height="100%" alt="View Organizer Event Details" src="https://github.com/user-attachments/assets/e1c35109-7891-42c5-a4a0-3e8aa6c2bffe" />
+
+## Join an Event
+
+<img width="100%" height="100%" alt="Join Event" src="https://github.com/user-attachments/assets/71952ff3-e060-4a13-816b-78f3f7b40d2b" />
+
+## Event Invitation
+
+<img width="100%" height="100%" alt="Event Invite (1)" src="https://github.com/user-attachments/assets/d90824eb-c287-474a-a607-feb03de96a1c" />
+
+## Edit Event
+
+<img width="100%" height="100%" alt="Edit Event" src="https://github.com/user-attachments/assets/afb77b63-00da-435b-9b66-9b642196eaf8" />
+
+## Create Event
+
+<img width="100%" height="100%" alt="Create Event" src="https://github.com/user-attachments/assets/3c1fb574-39bd-439d-b9ce-64f319a6d3ac" />
+
+
+
