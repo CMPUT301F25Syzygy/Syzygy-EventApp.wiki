@@ -6,7 +6,7 @@ This page contains all the user stories requested. We updated each story's risk 
 
 |User Story Code| User Story Description|
 |---|---|
-| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event.
+| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | x |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. |
 | US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for. |
 | US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. |
