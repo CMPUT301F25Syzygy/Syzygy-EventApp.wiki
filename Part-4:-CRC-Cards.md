@@ -1,13 +1,13 @@
 # CRC Cards
 
-# Administrator (inherits User) (model)
+# Admin (inherits User) (model)
 ## responsibility
 - A subclass of User, with extra permissions in the app
 ## collaborators
 - User
-- AdministratorFragment
+- AdminFragment
 
-# AdministratorFragment
+# AdminFragment
 ## responsibility
 - Display a dashboard that allows admins to administrate the app
 - Navigate to AdminProfileListFragment
@@ -24,38 +24,52 @@
 
 # AdminProfileListFragment
 ## responsibility
-- 
+- Display a list of all user profiles in the app
+- Allow admins to delete, promote, and demote users
 ## collaborators
-- 
+- UserListView
+- UserController
+- AdminFragment
 
 # AdminEventListFragment
 ## responsibility
-- 
+- Display a list of all events in the app
+- Allow admins to delete events, and their poster images
 ## collaborators
-- 
+- EventSummaryListView
+- EventController
+- AdminFragment
 
 # AdminImageListFragment
 ## responsibility
-- 
+- Display a list of all images in the app
+- Allow admins to delete images
 ## collaborators
-- 
+- ImageListView
+- UserController
+- EventController
+- AdminFragment
 
 # AdminNotificationListFragment
 ## responsibility
-- 
+- Display a list of all notifications in the app
+- Allow admins to delete notifications
 ## collaborators
-- 
+- NotificationListView
+- NotificationController
+- AdminFragment
 
 # AppInstallationId
 ## responsibility
-- 
+- Generates a unique ID based on the user device
 ## collaborators
-- 
+- N/A
 
 # CsvGenerator
 ## responsibility
 - Generate csv data from a set of columns (list of lists)
 ## collaborators
+- N/A
 
 
 # Event (model)
