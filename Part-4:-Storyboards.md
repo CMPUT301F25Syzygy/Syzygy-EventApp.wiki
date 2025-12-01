@@ -8,7 +8,7 @@
 
 ## View Organizer's Event Details
 
-<img width="100%" height="100%" alt="View Organizer Event Details" src="https://github.com/user-attachments/assets/e1c35109-7891-42c5-a4a0-3e8aa6c2bffe" />
+<img width="100%" height="100%" alt="View Organizer Event Details (3)" src="https://github.com/user-attachments/assets/c31c65c6-b0a0-4ad9-8c2c-ca0c3f2065c4" />
 
 ## Join an Event
 
