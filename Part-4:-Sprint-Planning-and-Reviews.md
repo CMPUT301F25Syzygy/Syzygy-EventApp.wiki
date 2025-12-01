@@ -44,17 +44,23 @@
      - Estimated Time: 3 hours
      - Assignees: Alex
 - Notifications and Lottery:
-     - Estimated Time: 10 hours
+     - Estimated Time: 15 hours
      - Assignees: Wren
 - Invitations:
      - Estimated Time: 10 hours
      - Assignees: Alex, Travis, Wren
 - Updated UML for part 4
-     - Estimated Time: 5 hours
-     - Assignees: Aliha, Sarah
+     - Estimated Time: 10 hours
+     - Assignees: Aliha, Alex
 - Update Wiki, UI Mockups, and Storyboards for part 4
-     - Estimated Time: 5 hours
+     - Estimated Time: 10 hours
      - Assignees: Maheen
+- Bug Fixes
+     - Estimated Time: 10 hours
+     - Assignees: Sarah, Wren, Alex, Travis
+- CSV Generation for accepted users
+     - Estimated Time: 3 hours
+     - Assignees: Sarah
 
 ## Notes:
 - Because this is a final week, there is no sprint retrospective/review
