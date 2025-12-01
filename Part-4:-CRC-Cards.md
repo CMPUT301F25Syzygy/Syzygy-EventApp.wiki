@@ -128,10 +128,17 @@
 
 # EventOrganizerDetailsView
 ## responsibility
-- 
+- Display the details of an event for organizers
+- Display controls to send and cancel notifications
+- Display controls to start the lottery draw
+- Display the list of users who are waiting, pending, and accepted
 ## collaborators
-- 
-
+- Event
+- Organizer
+- EventController
+- UserController
+- NotificationController
+- UserListView
 
 # EventSummaryListView
 ## responsibility
