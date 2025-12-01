@@ -12,7 +12,7 @@
 
 ## Join an Event
 
-<img width="100%" height="100%" alt="Join Event" src="https://github.com/user-attachments/assets/71952ff3-e060-4a13-816b-78f3f7b40d2b" />
+<img width="100%" height="100%" alt="Join Event (1)" src="https://github.com/user-attachments/assets/05a9210b-1085-4b74-9dee-3d05b1213c37" />
 
 ## Event Invitation
 
